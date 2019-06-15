@@ -3,12 +3,12 @@
 
 ### Autonomous Features
 These are fully autonomous features that currently work
-* RCL 1-8 (Economy, Buildings, Creep Scaling, Mineral Mining, Link Upgrading)
-* Automated Building (Wall/Ramparts on entrances, Structures RCL 1-8, Extensions are randomly placed left and right of main spawn)
-* Remote Mining (Mines any room adjacent to main room that is not hostile owned or source keeper room)
+* **RCL 1-8** (Economy, Buildings, Creep Scaling, Mineral Mining, Link Upgrading)
+* **Automated Building** (Wall/Ramparts on entrances, Structures RCL 1-8, Extensions are randomly placed left and right of main spawn)
+* **Remote Mining** (Mines any room adjacent to main room that is not hostile owned or source keeper room)
     * Dynamic Creep Defense (Defense Creeps will scale to threat in remote rooms)
     * Defense (Worker creeps will flee remote rooms if hostiles detected)
-* Market Orders (Sell resource native to the main room, Buy power if enabled and needed)
+* **Market Orders** (Sell resource native to the main room, Buy power if enabled and needed)
 
 ### Manual Features
 * Room expansion
