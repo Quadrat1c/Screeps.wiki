@@ -1,7 +1,7 @@
 # Screeps Warden Bot AI
 ## The goal of this bot is to have all features of the game coded in and fully autonomous. Code must be simple as possible and room for optimization and improvement. Serious military code will not be available to the public.
 
-### Autonomous Features
+### [Autonomous Features]
 These are fully autonomous features that currently work
 * **RCL 1-8** (Economy, Buildings, Creep Scaling, Mineral Mining, Link Upgrading)
 * **Automated Building** (Wall/Ramparts on entrances, Structures RCL 1-8, Extensions are randomly placed left and right of main spawn)
@@ -10,12 +10,12 @@ These are fully autonomous features that currently work
     * Defense (Worker creeps will flee remote rooms if hostiles detected)
 * **Market Orders** (Sell resource native to the main room, Buy power if enabled and needed)
 
-### Manual Features
+### [Manual Features]
 * Room expansion
 * PowerBank Farming
 * Power Creep Spawning
 
-### Creep Roles
+### [Creep Roles]
 * Main Room Roles:
     * miner
     * harvester
@@ -46,4 +46,4 @@ These are fully autonomous features that currently work
 * Misc Roles:
     * scout
 
-### Room Layout
+### [Room Layout]
